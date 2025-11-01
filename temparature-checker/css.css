@@ -1,0 +1,32 @@
+div {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+h1 {
+    color: #333;
+}
+form {
+    margin-top: 15px;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+input {
+    padding: 8px;
+    width: 200px;
+    margin-bottom: 10px;
+}
+button {
+    padding: 10px 15px;
+    background-color: #1835dd;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #5666f5;
+}
+#result{
+    color: green;
+}
